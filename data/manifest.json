@@ -1,0 +1,174 @@
+{
+  "datasets": [
+    {
+      "dataset": "BreastCancer",
+      "group": "UCI",
+      "file": "BreastCancer.npz",
+      "sha256": "7438427059efa6808ded64de4e73852ea418bfc3ae010209a27050a8805fc524",
+      "source": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+      "source_data": "https://archive.ics.uci.edu/static/public/17/data.csv",
+      "doi": "10.24432/C5DW2B"
+    },
+    {
+      "dataset": "Dermatology",
+      "group": "UCI",
+      "file": "Dermatology.npz",
+      "sha256": "91f48aa63242a820825e93af034b0a2abe8618dc68f66475005b079ba65a0db0",
+      "source": "https://archive.ics.uci.edu/dataset/33/dermatology",
+      "source_data": "https://archive.ics.uci.edu/static/public/33/data.csv",
+      "doi": "10.24432/C5FK5P"
+    },
+    {
+      "dataset": "Glass",
+      "group": "UCI",
+      "file": "Glass.npz",
+      "sha256": "686bbd63588e09bc9481c25d610de44818573ca269a8be0053728dd5f2d8123f",
+      "source": "https://archive.ics.uci.edu/dataset/42/glass+identification",
+      "source_data": "https://archive.ics.uci.edu/static/public/42/data.csv",
+      "doi": "10.24432/C5WW2P"
+    },
+    {
+      "dataset": "Ionosphere",
+      "group": "UCI",
+      "file": "Ionosphere.npz",
+      "sha256": "2520f3227c5774a834807598f73845f9c9b81fcd1ed70ab401f93f7f46f29881",
+      "source": "https://archive.ics.uci.edu/dataset/52/ionosphere",
+      "source_data": "https://archive.ics.uci.edu/static/public/52/data.csv",
+      "doi": "10.24432/C5W01B"
+    },
+    {
+      "dataset": "Optdigits",
+      "group": "UCI",
+      "file": "Optdigits.npz",
+      "sha256": "e6e641893a0e1a6b184f49d4f5c85329eced1666845999ac6533e15ccade8599",
+      "source": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+      "source_data": "https://archive.ics.uci.edu/static/public/80/data.csv",
+      "doi": "10.24432/C50P49"
+    },
+    {
+      "dataset": "Shuttle",
+      "group": "UCI",
+      "file": "Shuttle.npz",
+      "sha256": "f2c65ea447e2b0d4e9324a759d77c403dde1a1fdfe66886f67dbffcca593a0ac",
+      "source": "https://archive.ics.uci.edu/dataset/148/statlog+shuttle",
+      "source_data": "https://archive.ics.uci.edu/static/public/148/statlog+shuttle.zip",
+      "doi": "10.24432/C5WS31"
+    },
+    {
+      "dataset": "Sonar",
+      "group": "UCI",
+      "file": "Sonar.npz",
+      "sha256": "d485e1d15f6f1c8b194e0f7160abca3bae9a796e19f65426ef4f6df16b8538b0",
+      "source": "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks",
+      "source_data": "https://archive.ics.uci.edu/static/public/151/data.csv",
+      "doi": "10.24432/C5T01Q"
+    },
+    {
+      "dataset": "StatlogHeart",
+      "group": "UCI",
+      "file": "StatlogHeart.npz",
+      "sha256": "5cc353ea3db840c84481ea9b9e929ab962ce7ef0e2e5d227fef651be24fda7c7",
+      "source": "https://archive.ics.uci.edu/dataset/145/statlog+heart",
+      "source_data": "https://archive.ics.uci.edu/static/public/145/data.csv",
+      "doi": "10.24432/C57303"
+    },
+    {
+      "dataset": "Vertebral",
+      "group": "UCI",
+      "file": "Vertebral.npz",
+      "sha256": "1138de71a3c293ace89a58ef5afc4324203a83c84695edc5e650f49763b3827c",
+      "source": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+      "source_data": "https://archive.ics.uci.edu/static/public/212/data.csv",
+      "doi": "10.24432/C5K89B"
+    },
+    {
+      "dataset": "Yeast",
+      "group": "UCI",
+      "file": "Yeast.npz",
+      "sha256": "e249effd198a06b9f8b6adced0c8ce645dc1f46f183f3f8d25e927b213ead290",
+      "source": "https://archive.ics.uci.edu/dataset/110/yeast",
+      "source_data": "https://archive.ics.uci.edu/static/public/110/data.csv",
+      "doi": "10.24432/C5KG68"
+    },
+    {
+      "dataset": "Pima",
+      "group": "ADBench",
+      "file": "Pima.npz",
+      "sha256": "215454bb263a2f040945c9ea7bd7f06f1e89a61a3143bdb6f196e3887e801a7d",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/29_Pima.npz"
+    },
+    {
+      "dataset": "Vowels",
+      "group": "ADBench",
+      "file": "Vowels.npz",
+      "sha256": "4bfc4244d1c882773bbbc50d4a5db5e52276e53506e46b2d45e02d074cfcb1b6",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/40_vowels.npz"
+    },
+    {
+      "dataset": "SteelPlatesFaults",
+      "group": "ADBench",
+      "file": "SteelPlatesFaults.npz",
+      "sha256": "ec27301f9a4cf7c5d8b22c360cf37ddb043b7fb062465723dfd8b34e2771e5dd",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/12_fault.npz"
+    },
+    {
+      "dataset": "Cardiotocography",
+      "group": "ADBench",
+      "file": "Cardiotocography.npz",
+      "sha256": "5ae84910430f05923e11b6f537243263977c9136949dabd891e3570aeec51e29",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/7_Cardiotocography.npz"
+    },
+    {
+      "dataset": "Satimage-2",
+      "group": "ADBench",
+      "file": "Satimage-2.npz",
+      "sha256": "1b056e357f801b8b20c3f380a30224a3c4088d7ed764ec5a24828dc9b1918d6f",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/31_satimage-2.npz"
+    },
+    {
+      "dataset": "Pendigits",
+      "group": "ADBench",
+      "file": "Pendigits.npz",
+      "sha256": "c4936b89dcdad59d303020e492f763a0f54170080d787c77497609acbb9c2d79",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/28_pendigits.npz"
+    },
+    {
+      "dataset": "Lymphography",
+      "group": "ADBench",
+      "file": "Lymphography.npz",
+      "sha256": "dad977b04f4ea65b78ccd0e9f76b45175bad605165b37e63f3cc177845e67037",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/21_Lymphography.npz"
+    },
+    {
+      "dataset": "WBC",
+      "group": "ADBench",
+      "file": "WBC.npz",
+      "sha256": "650f9dcb129248f67a291be0974f533ef259fcbde50fce5c8ad2a1cb2652d03b",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/42_WBC.npz"
+    },
+    {
+      "dataset": "Stamps",
+      "group": "ADBench",
+      "file": "Stamps.npz",
+      "sha256": "99fe739447284f613fa54bf2dccdb51c5120175ce6260adec6dad77576c42509",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/37_Stamps.npz"
+    },
+    {
+      "dataset": "Wilt",
+      "group": "ADBench",
+      "file": "Wilt.npz",
+      "sha256": "c70b72aa611ec87b20efb400943ef3ce4f8bf7aa58fcef825fbd28cc5cee3cc9",
+      "source": "https://github.com/Minqi824/ADBench",
+      "source_data": "https://github.com/Minqi824/ADBench/blob/main/adbench/datasets/Classical/44_Wilt.npz"
+    }
+  ]
+}
