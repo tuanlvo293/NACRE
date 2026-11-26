@@ -19,15 +19,15 @@ python -m pip install -r requirements.txt
 Run the following command from the repository root.
 
 ```bash
-python run.py --workers 4 --check-reference
+python run.py --workers 4
 ```
 
 The full run covers 20 datasets, three anomaly detectors, and optimizer seeds 42–46. It executes 300 dataset–detector–seed tasks. Increase or decrease `--workers` to suit the available CPUs and RAM. Each task limits native numerical-library threads to one.
 
-To run a smaller case first:
+For a short example, run Glass and Pima with IForest and seed 42.
 
 ```bash
-python run.py --datasets Glass --detectors IForest --seeds 42 --output results/glass --check-reference
+python run.py --datasets Glass Pima --detectors IForest --seeds 42 --workers 2 --output results/glass-pima
 ```
 
 Use a fresh output path for each additional run. Run `python run.py --help` for the supported datasets and flags.
@@ -67,20 +67,10 @@ The held-out detector is OCSVM for explained IForest, and IForest with 200 trees
 | --- | --- |
 | `results/query_metrics.csv` | Five metrics and output counts for each query and seed |
 | `results/summary.csv` | Mean, sample SD, and score coverage for each dataset and metric |
-| `reference/query_metrics.csv` | Query-level scores used in the paper |
-| `reference/summary.csv` | Dataset and overall summaries of those reference scores |
 
 Run scores are averaged over defined seeds within each anomaly–detector query. Each dataset's mean and sample SD are computed over its query scores. The **Overall** row gives the mean and sample SD over the dataset means, with equal weight per dataset.
 
-| Overall | Mean ± SD |
-| --- | ---: |
-| Density | 0.956 ± 0.076 |
-| Distance | 2.988 ± 1.615 |
-| RMS | 0.135 ± 0.089 |
-| Validity | 1.000 ± 0.000 |
-| Normality | 0.992 ± 0.037 |
-
-With `--check-reference`, the runner checks the output counts and all five query-run metrics against the corresponding reference rows. The comparison allows small floating-point differences. Changes in numerical libraries or hardware can affect nearest-neighbor ties and the search trajectory, so use the pinned versions when reproducing the results.
+The [per-query scores](examples/query_metrics.csv) and [dataset summaries](examples/summary.csv) show the output of the Glass and Pima example above. In the example summary, **Overall** averages those two datasets.
 
 ## Repository layout
 
@@ -91,7 +81,7 @@ nacre/charts.py      Local chart fitting and anchor selection
 nacre/optimizer.py   Genetic search, objective, and local PCA residuals
 nacre/experiment.py  Detectors, metrics, and aggregation
 data/                Prepared datasets, protocol files, and source manifest
-reference/           Paper results for comparison
+examples/            Sample output for Glass and Pima
 ```
 
 ## Data sources

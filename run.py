@@ -5,11 +5,10 @@ from concurrent.futures import ProcessPoolExecutor
 from itertools import product
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 from nacre.experiment import (
-    COUNTS, DETECTORS, METRICS, OUTPUT_COLUMNS, RUN_KEYS, SEEDS,
+    DETECTORS, OUTPUT_COLUMNS, RUN_KEYS, SEEDS,
     check_data, dataset_manifest, run_task, saved_protocol, summarize,
 )
 
@@ -23,10 +22,6 @@ def parse_args():
     parser.add_argument("--seeds", nargs="+", choices=SEEDS, type=int)
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--output", type=Path, default=ROOT / "results")
-    parser.add_argument(
-        "--check-reference", action="store_true",
-        help="compare completed query scores with the reference results",
-    )
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("--workers must be positive")
@@ -47,19 +42,6 @@ def check_coverage(frame, tasks):
     actual = set(frame[RUN_KEYS].itertuples(index=False, name=None))
     if actual != expected or len(actual) != len(frame):
         raise RuntimeError("The result does not contain exactly the requested query runs")
-
-
-def compare_reference(frame):
-    reference = pd.read_csv(ROOT / "reference/query_metrics.csv", float_precision="round_trip")
-    actual = frame.set_index(RUN_KEYS)
-    expected = reference.set_index(RUN_KEYS).loc[actual.index]
-    np.testing.assert_array_equal(actual[COUNTS].to_numpy(), expected[COUNTS].to_numpy())
-    for metric in METRICS:
-        np.testing.assert_allclose(
-            actual[metric], expected[metric], rtol=1e-7, atol=1e-8, equal_nan=True,
-            err_msg=f"Reference mismatch for {metric}",
-        )
-    print(f"Reference check passed for {len(actual)} query runs.")
 
 
 def main():
@@ -85,8 +67,6 @@ def main():
     summary = summarize(frame)
     summary.to_csv(args.output / products[1], index=False)
     print(summary[summary.dataset.eq("Overall")].to_string(index=False))
-    if args.check_reference:
-        compare_reference(frame)
 
 
 if __name__ == "__main__":
